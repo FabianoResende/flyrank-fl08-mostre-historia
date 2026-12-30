@@ -62,6 +62,23 @@ portfolio-v2/
 
 ## 6. Como reproduzir localmente
 
+### Código-fonte
+
+Os arquivos necessários para reproduzir o portfólio
+estão disponíveis na pasta `portfolio-v2/`
+deste repositório.
+
+A pasta contém HTML, CSS, JavaScript, favicon,
+configurações da Netlify e recursos utilizados
+pela aplicação.
+
+Para executar localmente, entre na pasta
+`portfolio-v2/` e siga as instruções abaixo.
+
+O formulário Netlify Forms depende da configuração
+de hospedagem e não funciona com o servidor
+HTTP simples do Python.
+
 ### Pré-requisitos
 
 - Navegador moderno.
